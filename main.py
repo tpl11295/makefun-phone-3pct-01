@@ -3,6 +3,12 @@
 Writes one original funny sentence, at most 140 characters, spoken
 by a phone whose battery has just hit 3% and is about to die, to
 /output/entry.txt. Deterministic: the same bytes every run, no network.
+
+The line is a dying declaration, not a goodbye: the phone names its
+killer (the flashlight, left on since Tuesday) and the twist is that it
+suffered in silence the whole time. Concrete detail plus a
+murder-mystery mechanism, instead of the charger-goodbye lines most
+entries will reach for.
 """
 
 import os
